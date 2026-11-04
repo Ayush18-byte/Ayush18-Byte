@@ -16,7 +16,7 @@
 
 ## 👋 A little about me
 
-Hey! I'm Ayush, a final-year Information Technology student at **VIT Bihar**.
+Hey! I'm Ayush, a final-year Information Technology student at **VIT VELLORE**.
 
 I'm someone who enjoys exploring technology from different perspectives. I started with programming and problem-solving, but somewhere along the way, I developed a genuine interest in data analytics.
 
