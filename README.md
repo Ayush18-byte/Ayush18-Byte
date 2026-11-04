@@ -121,6 +121,27 @@ I believe there's a lot more to learning than just academics, and some of the be
 
 ---
 
+## 🤝 Leadership & Campus Experience
+
+### 🎪 Rivera — Sponsorship & Coordination
+
+Being a Rivera Coordinator gave me an opportunity to explore the business and management side of college events.
+
+My primary responsibility was bringing sponsors on board for the fest, building relationships with potential partners and presenting sponsorship opportunities that made investing in the event worthwhile.
+
+A few things I was involved in:
+
+* **Sponsor Acquisition:** Identifying and approaching potential sponsors to secure partnerships for the fest.
+* **Negotiation & Deal Management:** Discussing sponsorship terms, managing expectations and working towards mutually beneficial agreements.
+* **Value Proposition:** Understanding sponsor requirements and communicating the visibility, reach and promotional opportunities our fest could offer.
+* **Stakeholder Management:** Maintaining communication with sponsors and ensuring commitments were properly coordinated.
+* **Leadership & Ownership:** Taking responsibility for sponsorship-related activities and working towards making partnerships successful.
+
+It taught me that bringing people together, understanding their expectations and creating value are just as important as having technical skills.
+
+**A little experience in business, a lot of learning in people management.**
+
+
 ## 📊 GitHub Statistics
 
 <div align="center">
