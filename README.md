@@ -142,22 +142,6 @@ It taught me that bringing people together, understanding their expectations and
 **A little experience in business, a lot of learning in people management.**
 
 
-## 📊 GitHub Statistics
-
-<div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=Ayush18-byte&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
-
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ayush18-byte&layout=compact&theme=tokyonight&hide_border=true" />
-
-<br><br>
-
-<img width="90%" src="https://streak-stats.demolab.com?user=Ayush18-byte&theme=tokyonight&hide_border=true" />
-
-</div>
-
----
-
 ## 🌱 What I'm up to
 
 * Strengthening my software development and problem-solving skills.
@@ -170,9 +154,17 @@ It taught me that bringing people together, understanding their expectations and
 
 ## 🤝 Let's Connect
 
-Always happy to connect with people who enjoy technology, share ideas, build interesting things or simply have a good conversation.
+I'm always happy to connect with people who enjoy technology, share ideas, build interesting things or simply have a good conversation.
 
 <div align="center">
+
+<a href="mailto:ayushkumar28604@gmail.com">
+<img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white">
+</a>
+
+<a href="https://www.linkedin.com/in/ayush-kumar-5586632aa/">
+<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white">
+</a>
 
 <a href="https://github.com/Ayush18-byte">
 <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white">
@@ -183,3 +175,4 @@ Always happy to connect with people who enjoy technology, share ideas, build int
 **Still learning. Still building. Still curious.**
 
 </div>
+
