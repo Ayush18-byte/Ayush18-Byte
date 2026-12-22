@@ -170,6 +170,12 @@ I'm always happy to connect with people who enjoy technology, share ideas, build
 <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white">
 </a>
 
+<p align="center">
+  <a href="https://ayush-port-007.netlify.app/" target="_blank">
+    <img src="https://img.shields.io/badge/🚀_Explore_My_Portfolio-111827?style=for-the-badge&logo=netlify&logoColor=00C7B7" alt="Portfolio" />
+  </a>
+</p>
+
 <br><br>
 
 **Still learning. Still building. Still curious.**
